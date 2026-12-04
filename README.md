@@ -1,15 +1,4 @@
-<a id="top"></a>
 
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:8EC5FC,100:E0C3FC&amp;height=170&amp;section=header&amp;text=Yuchan%20Jung&amp;fontSize=44&amp;fontColor=334155&amp;desc=AI%20Service%20Development&amp;descAlignY=66&amp;descSize=16" alt="Yuchan Jung · AI Service Development" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://img.shields.io/badge/AI%20Services%20%C2%B7%20Backend%20%C2%B7%20Financial%20IT-7961A8?style=flat-square">
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=3000&amp;pause=1800&amp;color=BDA9EA&amp;center=true&amp;vCenter=true&amp;width=500&amp;height=44&amp;lines=AI+Service+Development%3BBackend+Engineering%3BFinancial+IT&amp;repeat=true">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=3000&amp;pause=1800&amp;color=7961A8&amp;center=true&amp;vCenter=true&amp;width=500&amp;height=44&amp;lines=AI+Service+Development%3BBackend+Engineering%3BFinancial+IT&amp;repeat=true" width="500" alt="AI Service Development · Backend Engineering · Financial IT" />
-  </picture>
 </p>
 
 <h3 align="center">정유찬 · Yuchan Jung</h3>
