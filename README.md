@@ -2,9 +2,6 @@
 </p>
 
 <h3 align="center">정유찬 · Yuchan Jung</h3>
-
-<p align="center">
-  <b>AI 기능을 서비스에 연결하고, 사용자가 결과를 확인하는 과정까지 구현합니다.</b>
 </p>
 
 <p align="center">
@@ -13,7 +10,7 @@
   <a href="https://github.com/CAPSTONE-skydetect/skydetect-ai"><img src="https://img.shields.io/badge/GITHUB-SKYDETECT-C8D4F0?style=for-the-badge&amp;labelColor=334155" alt="SkyDetect GitHub 저장소 열기" /></a>
 </p>
 
-<p align="center"><sub>단국대학교 컴퓨터공학과 · 경영학 부전공 · 학부연구생</sub></p>
+<p align="center"><sub>단국대학교 컴퓨터공학과 · 경영학과 </sub></p>
 
 <br><br>
 
