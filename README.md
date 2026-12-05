@@ -7,7 +7,7 @@
 <p align="center">
   <a href="#projects"><img src="https://img.shields.io/badge/PROJECTS-VIEW-B9DDFC?style=for-the-badge&amp;labelColor=334155" alt="주요 프로젝트 보기" /></a>
   <a href="#awards"><img src="https://img.shields.io/badge/AWARDS-VIEW-D9C7F4?style=for-the-badge&amp;labelColor=334155" alt="수상 내역 보기" /></a>
-  <a href="https://github.com/CAPSTONE-skydetect/skydetect-ai"><img src="https://img.shields.io/badge/GITHUB-SKYDETECT-C8D4F0?style=for-the-badge&amp;labelColor=334155" alt="SkyDetect GitHub 저장소 열기" /></a>
+  
 </p>
 
 <p align="center"><sub>단국대학교 컴퓨터공학과 · 경영학과 </sub></p>
@@ -125,7 +125,7 @@ https://kakao-impact-foundation.github.io/campus_2026_spring/projects/17/
 | 기간 | 소속·활동 | 주요 경험 |
 | :--- | :--- | :--- |
 | 2025.09 – 12 | **단국대학교 영화예술연구회** | 회장, 단편영화 제작 및 완성작 상영을 운영 |
-| 2023.07 – 2024.12 | **단국대학교 경영학과 학술학회 파도** | 기업 연계 아이디어 공모전 기획·운영, 키움증권 ETF 상품 마케팅 제안 공모전 팀 3위 |
+| 2023.07 – 2024.12 | **단국대학교 경영학과 </p>학술학회 파도** | 기업 연계 아이디어 공모전 기획·운영,</p> 키움증권 ETF 상품 마케팅 제안 공모전 팀 3위 |
 
 <br><br>
 
